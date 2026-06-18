@@ -1,0 +1,268 @@
+.gradient-background {
+  background: linear-gradient(300deg, #2c5ead, #aeaeae, #1591dc);
+  background-size: 180% 180%;
+  animation: gradient-animation 18s ease infinite;
+  display: flex;
+  justify-content: center;
+}
+
+@keyframes gradient-animation {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.fade-box {
+  position: relative;
+  background: white;
+  padding: 60px;
+}
+
+/* fade effect */
+.fade-box::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 120px;
+
+  background: linear-gradient(to bottom, rgba(255, 255, 255, 0), white);
+}
+
+.img-fluid {
+  width: 100%;
+  height: auto;
+
+  -webkit-mask-image: linear-gradient(to bottom, black 70%, transparent 100%);
+  mask-image: linear-gradient(to bottom, black 70%, transparent 100%);
+}
+
+.occupation {
+  color: #232f72;
+}
+
+.feature-icon {
+  width: 4rem;
+  height: 4rem;
+  border-radius: 0.75rem;
+}
+
+.btn-primary {
+  background-color: #2c5ead;
+  border-color: #00000000;
+}
+
+.developer {
+  gap: 30px;
+  width: 500px;
+  margin-top: 30px;
+}
+
+@media (max-width: 575.98px) {
+  .developer {
+    display: block;
+    float: none;
+    width: 100%;
+    margin: 0;
+  }
+}
+
+@media (min-width: 576px) and (max-width: 767.98px) {
+  .developer {
+    display: block;
+    float: none;
+    width: 100%;
+    margin: 0;
+  }
+}
+
+/* 📱 Tablets */
+@media (min-width: 768px) and (max-width: 991.98px) {
+  .developer {
+    display: block;
+    float: none;
+    width: 100%;
+    margin: 0;
+  }
+}
+
+/* 💻 Laptops */
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  .developer {
+    display: block;
+    float: none;
+    width: 100%;
+    margin: 0;
+  }
+}
+.developer p {
+  color: #232f72;
+  font-size: 17px;
+  line-height: 1.5;
+  text-align: justify;
+  letter-spacing: 0.5px;
+}
+
+.about-me {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 40px;
+  margin-bottom: 20px;
+}
+
+@media (max-width: 575.98px) {
+  .about-me {
+    display: flex;
+    flex-direction: column;
+    margin-top: 40px;
+    width: auto;
+    justify-content: center;
+  }
+}
+
+/* 📱 Small devices (large phones) */
+@media (min-width: 576px) and (max-width: 767.98px) {
+  .about-me {
+    display: flex;
+    flex-direction: column;
+    margin-top: 40px;
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+/* 📱 Tablets */
+@media (min-width: 768px) and (max-width: 991.98px) {
+  .about-me {
+    display: flex;
+    flex-direction: column;
+    margin-top: 40px;
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+/* 💻 Laptops */
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  .about-me {
+    display: flex;
+    flex-direction: row;
+    margin-top: 40px;
+    width: 46%;
+    justify-content: center;
+  }
+}
+
+.web {
+  height: 200px;
+  width: auto;
+  float: left;
+  border-radius: 10px;
+  display: inline;
+  margin-right: 15px;
+  margin-bottom: 5px;
+}
+
+@media (max-width: 575.98px) {
+  .web {
+    display: flex;
+    height: 150px;
+    justify-content: center;
+  }
+}
+
+/* 📱 Small devices (large phones) */
+@media (min-width: 576px) and (max-width: 767.98px) {
+  .web {
+    display: flex;
+    height: 150px;
+    justify-content: center;
+  }
+}
+
+/* 📱 Tablets */
+@media (min-width: 768px) and (max-width: 991.98px) {
+  .web {
+    display: flex;
+    height: 200px;
+    justify-content: center;
+  }
+}
+
+/* 💻 Laptops */
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  .web {
+    display: flex;
+    height: 150px;
+    justify-content: center;
+  }
+}
+
+.robot {
+  height: 200px;
+  width: auto;
+  float: right;
+  margin-left: 25px;
+  margin-bottom: 5px;
+  border-radius: 10px;
+  display: inline;
+}
+
+@media (max-width: 575.98px) {
+  .robot {
+    display: flex;
+    height: 150px;
+    justify-content: center;
+  }
+}
+
+/* 📱 Small devices (large phones) */
+@media (min-width: 576px) and (max-width: 767.98px) {
+  .robot {
+    display: flex;
+    height: 150px;
+    justify-content: center;
+  }
+}
+
+/* 📱 Tablets */
+@media (min-width: 768px) and (max-width: 991.98px) {
+  .robot {
+    display: flex;
+    height: 200px;
+    justify-content: center;
+  }
+}
+
+/* 💻 Laptops */
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  .robot {
+    display: flex;
+    height: 150px;
+    justify-content: center;
+  }
+}
+
+a {
+  cursor: pointer;
+  text-decoration: none;
+  color: rgb(15, 80, 170);
+}
+
+.footer-link {
+  margin-left: 20px;
+  margin-right: 20px;
+}
+
+.bottom-container > p {
+  width: 100%;
+  text-align: center;
+}
